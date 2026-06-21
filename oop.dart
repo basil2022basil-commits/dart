@@ -10,3 +10,16 @@ class Animal {
     print("Life Span: $lifeSpan.");
   }
 }
+class student {
+
+
+  String? name;
+  int? age;
+  double? grade;
+  void display () {
+
+    print(" student name is $name");
+    print("student age is $age");
+    print("student grade is $grade");
+  }
+}
