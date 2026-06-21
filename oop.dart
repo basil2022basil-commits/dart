@@ -77,3 +77,5 @@ void main(){
   //functions of simple interest called
   print("Simple Interest is ${simpleInterest.interest()}.");
 }
+
+

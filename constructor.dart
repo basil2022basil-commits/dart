@@ -20,3 +20,6 @@ void main() {
   print("Age: ${student.age}");
   print("Roll Number: ${student.rollNumber}");
 }
+
+
+// defult constructor
