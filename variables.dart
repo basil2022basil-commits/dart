@@ -14,6 +14,11 @@ print ("is he maried $ismarried");
  const pi  =3.14;
  
  print ("value of pi = $pi");
+ // NAMING
+  var fullName = "baselo mohamed";
+  print ("full name is $fullName");
+  
+
 
 
 
