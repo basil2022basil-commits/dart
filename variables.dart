@@ -10,8 +10,10 @@ print ("from $country");
 print ("$age years old");
 print ("height is $height");
 print ("is he maried $ismarried");
-
-
+//CONSTANT
+ const pi  =3.14;
+ 
+ print ("value of pi = $pi");
 
 
 
