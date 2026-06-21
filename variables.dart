@@ -5,6 +5,12 @@ int age = 26;
 num height= 169;
 bool ismarried=false;
 
+print ("name is $name");
+print ("from $country");
+print ("$age years old");
+print ("height is $height");
+print ("is he maried $ismarried");
+
 
 
 
