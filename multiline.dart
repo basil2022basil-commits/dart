@@ -16,4 +16,13 @@ I am also writing here.
 // Printing Information   
 print("Multiline text is $multiLineText");
 print("Other multiline text is $otherMultiLineText");
+
+   
+// Using \n and \t   
+print("I am from \nUS.");
+print("I am from \tUS.");
+
+
+
+
 }
