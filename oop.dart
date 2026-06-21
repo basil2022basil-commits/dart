@@ -65,7 +65,7 @@ class student {
     return (principal! * rate! * time!)/100;
   }
 }
-void main(){
+void master(){
   //object of simple interest created
   SimpleInterest simpleInterest = SimpleInterest();
   
