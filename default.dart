@@ -1,4 +1,3 @@
-// default constructor in dart
 class Laptop {
   String? brand;
   int? price;
@@ -10,4 +9,6 @@ class Laptop {
 
 void main() {
   Laptop laptop = Laptop();
+  print(laptop.brand);
+  print(laptop.price);
 }
