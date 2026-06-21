@@ -51,7 +51,7 @@ class student {
 
     
 
-    // classes and objects
+    // class and objects
     
     
     class SimpleInterest{
